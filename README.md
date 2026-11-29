@@ -28,7 +28,7 @@ I'm a Year 2 Information Technology student at Republic Polytechnic, majoring in
 <h2>GitHub stats</h2>
 
 <p>
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Aangelo555&show_icons=true&hide_border=true&bg_color=121110&title_color=e6b872&text_color=ede8df&icon_color=e6b872" alt="GitHub stats" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Aangelo555&show_icons=true&hide_rank=true&hide_border=true&bg_color=121110&title_color=e6b872&text_color=ede8df&icon_color=e6b872" alt="GitHub stats" />
   <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aangelo555&layout=compact&hide_border=true&bg_color=121110&title_color=e6b872&text_color=ede8df" alt="Top languages" />
 </p>
 
